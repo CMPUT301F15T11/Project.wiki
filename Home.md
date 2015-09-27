@@ -1,5 +1,5 @@
 Welcome to the Project wiki!
-This is a CMPUT 301 2015 fall term group project for team 11.
+This is a CMPUT 301 2015 fall term group project for team 11. \n
 This project is working on Android Studio.
 Group member[6] { 
 Dingkai Liang (dingkai);

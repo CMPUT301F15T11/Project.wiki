@@ -1,6 +1,6 @@
 ##Inventory
 
-US01.01.01
+US01.01.01  
 As an owner, I want to remove, edit, or add an DVD to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
 
 US01.02.01

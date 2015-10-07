@@ -1,5 +1,3 @@
-#Glossary of Terms Used By Team11 
-
 ##DVDTrader  
 The name of our Android application.
 

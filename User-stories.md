@@ -1,19 +1,15 @@
-Inventory
+##Inventory
 
 US01.01.01
-
 As an owner, I want to remove, edit, or add an DVD to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
 
 US01.02.01
-
 As an owner, I want to view my inventory and its details.
 
 US01.03.01
-
 As an owner, I want to view each of my inventory DVDs.
 
 US01.03.01
-
 As an owner, not every DVD in my inventory will be shared or listed. DVDs that are not to publicly shared will not be. As an owner, I might use them for trades.
 
 US01.04.01
@@ -27,85 +23,68 @@ As an owner, I want the category for an DVD to be one of 10 relevant categories 
 
 US01.07.01
 As an owner, I want the entry of an DVD to have minimal required navigation in the user interface. It must be easy to describe an DVD.
-Friends
+
+##Friends
 
 US02.01.01
-
-As an owner, I want to track people I know. Adding a textual username should be enough.
-
+As an owner, I want to track people I know. Adding a textual username should be enough.  
+  
 US02.02.01
-
 As an owner, I want to add friends
 
 US02.03.01
-
 As an owner, I want to remove friends
 
 US02.04.01
-
 As an owner or borrower, I will have a profile where by my contact information and city are recorded.
 
 US02.05.01
-
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 Browse Search Inventories of Friends
 
 US03.01.01
-
 As an borrower, I want to search the inventories of my friends.
 
 US03.01.02
-
 As an borrower, I want to search/browse the inventories of my friends by category.
 
 US03.01.03
-
 As an borrower, I want to search/browse the inventories of my friends by textual query.
 
 US03.02.01
-
 As an owner, any of my publicly shared DVDs will be browseable / searchable by my friends.
 Trade with Friends
 
 US03.01.01
-
 As an borrower, I want to offer a trade with a friend. A trade will consist of an DVD from the owner's inventory and 0 or more DVDs from the borrower's inventory.
 
 US03.02.01
-
 As an owner, when a borrower offers a trade I will be notified of the trade.
 
 US03.03.01
-
 As an owner, I can accept or decline a trade.
 
 US03.04.01
-
 As an owner, upon declining a trade I can offer a counter trade initialized with the DVDs of the declined trade.
 
 US03.05.01
-
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 
 US03.06.01
-
 As a borrower, when composing a trade or counter-trade I can delete the trade
 
 US03.07.01
-
 As an owner, if I accept a trade both parties will be emailed all trade and DVD information relevant to the trade, as well owner comments for how to continue on with the trade.
 
 US03.08.01
-
 As an owner or borrower, I can browse all past and current trades involving me.
 
 US03.09.01
-
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
 
 
-Photographs of DVDs
+##Photographs of DVDs
 
 US06.01.01
 As an owner, I want to optionally attach photographs of DVDs to the DVD. Photos are optional for DVDs.
@@ -124,7 +103,7 @@ As a borrower, I want to enable or disable photograph downloads.
 
 
 
-Offline Behaviour
+##Offline Behaviour
 
 US09.01.01
 As an owner, I want to make inventory DVDs while offline, and push application and expense information online once I get connectivity.
@@ -137,7 +116,7 @@ As a borrower, I should be able to browse the inventories of friends that I prev
 
 
 
-Configuration
+##Configuration
 
 US10.01.01
 As a user, I should be to specify if I download images or not.

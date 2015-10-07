@@ -45,7 +45,7 @@ The appearance and a feature that distinguishes or identifies different DVD(s).
 ##Category  
 A categories is a specifically defined division in a system of classification of DVD(s). Every user has 10 fixed categories so that they can distribute DVDs into different categories. Each category can have 0 or more items. The 10 Categories are "Action","Adventure","Animation","Fantasy","Documentary","ScienceFiction","Family","Music","Horror","Romance".
 
-#Comments  
+##Comments  
 A borrower can leave comments below the DVD(s) after returning it. That comments can provide information of the DVD(s) to help other people who wants to borrow it. And there is no restriction to the material of the comment.
 
 ##textual query  

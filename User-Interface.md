@@ -1,7 +1,7 @@
 ##Main screen of the app  
   
 **P1**  
-**User will choose from four options to proceed**  
+**Main screen.**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/Main1.png)
   
   
@@ -12,38 +12,38 @@
 ##For My Inventory  
   
 **P2**  
-**When clicking "Inventory" in main page, owner will be displayed will all DVDs in his inventory**
+**Inventory listing. When clicking "Inventory" in main screen, owner will be displayed will all DVDs in his inventory**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/MyInventory1.png)  
   
 **P3**  
-**By clicking "menu" button and choose "search" option**  
+**UI for Search by text query**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/MyInventory_Search1.png)  
   
 **P4**  
-**By clicking "menu" button and choose "browse" option**
+**UI for Browse by categories**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/Browse_Activity1.png)  
   
 **P5**  
-**By clicking into one of the 10 categories**  
+**UI for showing the DVDs in a specific category**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/BrowseRomantic.png)
   
 **P6**  
-**By clicking "menu" button and choose "add a new DVD" option**
+**UI for adding a new DVD**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/AddNewDVD1.png)  
     
    
    
 ##For My Friends  
 **P7**  
-**When choosing "My Friends" in the main screen(P1), user will be shown with all his friends**   
+**UI for listing all friends**   
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/FriendsList1.png)  
   
 **P8**  
-**By clicking "menu" button and choose "add new friend" option**  
+**UI for adding/tracking a new friend**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/AddFriends1.png)  
   
 **P9**
-**By clicking into one of owner's friends**
+**UI for checking a friend's profile**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/FriendProfile.png)
 
   
@@ -52,24 +52,24 @@
 ##For Trade  
   
 **P10**  
-**When choosing "Trade" option in main screen, user will be led to Trade Center**  
+**UI for the trade center**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/TradeCenter.png)  
   
 **P11**  
-**When clicking "Start a new trade" in trade center(P10)**  
+**UI for starting a new trade**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/StartTrade1.png)  
   
 **P12**  
-**When a new trade is created by clicking "Send" button in P11**
+**UI for showing details of a trade**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/TradeDetailsComplete.png)  
   
 **P13**  
-**When clicking "Incoming trades" in trade center(P10)  **
+**UI for showing notifications of trade requests**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/IncomingTrade.png) 
-Note: when clicking into one of incoming trades for details, the UI for that page will be almost the same as P9   
+Note: when clicking into one of incoming trade-notifications for details, the UI for that page will be almost the same as P9   
   
 **P14**  
-**When clicking "All trades" in trade center(P10)**  
+**UI for showing all trades including current and past trades**  
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/AllTrade.png)  
 Note: when clicking into one of all trades recorded for details, the UI for that page will be almost the same as P9   
   
@@ -78,11 +78,11 @@ Note: when clicking into one of all trades recorded for details, the UI for that
 ##For Config  
   
 **P15**  
-**When choosing "Config" option in main screen(P1)**   
+**UI for configuration settings**   
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/Config.png)  
   
 **P16**  
-**When clicking "My Profile" button in P15**
+**UI for editing my own profile**
 ![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/UI/MyProfile.png)  
 
 

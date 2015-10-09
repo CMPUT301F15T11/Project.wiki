@@ -1,3 +1,5 @@
+ ( See the PDF version at https://github.com CMPUT301F15T11 Project blob XiZhang Storyboard.pdf)
+
 ![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.001.jpg)
 ![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.002.jpg)
 ![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.003.jpg)

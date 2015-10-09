@@ -1,14 +1,1 @@
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.001.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.002.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.003.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.004.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.005.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.006.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.007.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.008.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.009.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.010.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.010.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.010.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.010.jpg
-https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.010.jpg
+![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.001.jpg)

@@ -19,7 +19,7 @@ Qingdai Du{
 
 }
 
-Zhaorui Chen{
+Zhaorui Chen{  
   Task Plan and Assign  
   UI prototyping and designing  
   xml composing  

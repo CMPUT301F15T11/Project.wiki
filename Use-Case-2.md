@@ -5,7 +5,7 @@
 **Test case**: testTrack() in testFriends.java  
 **Participating actor**: Owner  
 **Goal**: Owner is able to track a known person  
-**Tigger** : Owner want to track a known person  
+**Trigger** : Owner want to track a known person  
 **Precondition**: Owner knows the name of the person who the owner want to tracked  
 **Postcondition**: Owner tracked this person  
 **Basic Flow**:	  
@@ -25,7 +25,7 @@
 **Test case**: testAddFriend() in testFriends.java  
 **Participating actor**: Owner  
 **Goal**: Owner is able to add friends  
-**Tigger** : Owner wants to add a person as friend  
+**Trigger** : Owner wants to add a person as friend  
 **Precondition**: Owner knows this person and has tracked him/her  
 **Postcondition**: Owner added the person as friend  
 **Basic Flow**:	  
@@ -41,7 +41,7 @@ None
 **Test case**: testRemoveFriend() in testFriends.java  
 **Participating actor**: Owner, Friend  
 **Goal**: Owner is able to remove a friend  
-**Tigger**: Owner wants to remove a friend in friend list  
+**Trigger**: Owner wants to remove a friend in friend list  
 **Precondition**: None  
 **Postcondition**: Owner removed the friend from friend list  
 **Basic Flow**:	  
@@ -59,7 +59,7 @@ None
 **Test case**: testCreateProfile() in testFriends.java  
 **Participating actor**: User  
 **Goal**: User is able to have a profile  
-**Tigger** : User first time log in   
+**Trigger** : User first time log in   
 **Precondition**: User has no profie yet  
 **Postcondition**: User had a profile  
 **Basic Flow**:	  
@@ -78,7 +78,7 @@ None
 **Test case**: viewProfile() in testFriends.java  
 **Participating actor**: User  
 **Goal**: User is able to view profile of anyone  
-**Tigger**: User wants to view profile of another user  
+**Trigger**: User wants to view profile of another user  
 **Precondition**: User knows the name of target user or target user is in user's friend list  
 **Postcondition**: The target profile is present  
 **Basic Flow**:	  

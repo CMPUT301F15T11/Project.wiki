@@ -99,4 +99,10 @@ Photographs of DVD(s) which were updated by the owner, it is not mandatory and c
 ##Attach  
 The action that owners upload photographs for items in their inventories.
 
+#Competitive products  
+These two are DVD exchanging websites  
+http://www.cdexchange-sa.com/index.htm  
+http://www.swapadvd.com/index.php  
+
+
 <Created by Qingdai, Zhaorui>

@@ -112,16 +112,16 @@ No
 There is at least one DVD  
 
 ##UC01.06.01  
-Use case Name: CategoryDVD  
-Use case label: UC01.06.01  
-Use Story: US01.06.01  
-Test case: testCategory() in testInventory.java  
-Participating actor: owner  
-Goal: DVD is in one of 10 categories  
-Trigger: Easy for owner to allocate category  
-Precondition: There is at least one DVD  
-Postcondition: Save the category in the details  
-Basic Flow:    
+**Use case Name**: CategoryDVD  
+**Use case label**: UC01.06.01  
+**Use Story**: US01.06.01  
+**Test case**: testCategory() in testInventory.java  
+**Participating actor**: owner  
+**Goal**: DVD is in one of 10 categories  
+**Trigger**: Easy for owner to allocate category  
+**Precondition**: There is at least one DVD  
+**Postcondition**: Save the category in the details  
+**Basic Flow**:    
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD and goes into details  
@@ -130,5 +130,5 @@ Basic Flow:
 6. System returns the edit interface  
 7. Owner chooses the category the DVD belongs to  
   
-Exception:  
+**Exception**:  
 7 Error metioned of owner chooses nothing  

@@ -25,7 +25,7 @@
   
 **P5**  
 **By clicking into one of the 10 categories**  
-TBD  
+![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/BrowseRomantic.png)
   
 **P6**  
 **By clicking "menu" button and choose "add a new DVD" option**
@@ -44,7 +44,7 @@ TBD
   
 **P9**
 **By clicking into one of owner's friends**
-TBD  
+![](https://github.com/CMPUT301F15T11/Project/blob/master/doc/FriendProfile.png)
 
   
   

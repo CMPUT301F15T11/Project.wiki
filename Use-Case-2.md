@@ -4,7 +4,7 @@
 **Use Story**: US02.01.01  
 **Test case**: testTrack() in testFriends.java  
 **Participating actor**: Owner  
-**Goal **: Owner is able to track a known person  
+**Goal**: Owner is able to track a known person  
 **Tigger** : Owner want to track a known person  
 **Precondition**: Owner knows the name of the person who the owner want to tracked  
 **Postcondition**: Owner tracked this person  
@@ -24,7 +24,7 @@
 **Use Story**: US02.02.01  
 **Test case**: testAddFriend() in testFriends.java  
 **Participating actor**: Owner  
-**Goal **: Owner is able to add friends  
+**Goal**: Owner is able to add friends  
 **Tigger** : Owner wants to add a person as friend  
 **Precondition**: Owner knows this person and has tracked him/her  
 **Postcondition**: Owner added the person as friend  
@@ -40,8 +40,8 @@ None
 **Use Story**: US02.03.01  
 **Test case**: testRemoveFriend() in testFriends.java  
 **Participating actor**: Owner, Friend  
-**Goal **: Owner is able to remove a friend  
-**Tigger **: Owner wants to remove a friend in friend list  
+**Goal**: Owner is able to remove a friend  
+**Tigger**: Owner wants to remove a friend in friend list  
 **Precondition**: None  
 **Postcondition**: Owner removed the friend from friend list  
 **Basic Flow**:	  
@@ -58,7 +58,7 @@ None
 **Use Story**: US02.04.01  
 **Test case**: testCreateProfile() in testFriends.java  
 **Participating actor**: User  
-**Goal **: User is able to have a profile  
+**Goal**: User is able to have a profile  
 **Tigger** : User first time log in   
 **Precondition**: User has no profie yet  
 **Postcondition**: User had a profile  
@@ -77,8 +77,8 @@ None
 **Use Story**: US02.05.01  
 **Test case**: viewProfile() in testFriends.java  
 **Participating actor**: User  
-**Goal **: User is able to view profile of anyone  
-**Tigger **: User wants to view profile of another user  
+**Goal**: User is able to view profile of anyone  
+**Tigger**: User wants to view profile of another user  
 **Precondition**: User knows the name of target user or target user is in user's friend list  
 **Postcondition**: The target profile is present  
 **Basic Flow**:	  

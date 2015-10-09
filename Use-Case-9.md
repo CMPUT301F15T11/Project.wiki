@@ -5,7 +5,7 @@
 **Test case**: testMakeOffline() in testOffline.java  
 **Participating actor**: Owner  
 **Goal**: Owner wants to make changes to his inventory items while offline, and when device is connected to Internet, the changes will be automatically updated.  
-**Tigger**: Owner's device is not connected to Internet currently, and owner makes some changes(e.g add, remove or edit items) to his own inventory  
+**Trigger**: Owner's device is not connected to Internet currently, and owner makes some changes(e.g add, remove or edit items) to his own inventory  
 **Precondition**: Owner has an inventory and has made some changes to it.  
 **Postcondition**: Changes to the inventory are pushed online  
 **Basic Flow**:  
@@ -23,7 +23,7 @@
 **Test case**: testPushTradeOnline() in testOffline.java  
 Participating actor: Borrower  
 **Goal** : Borrower wants to make trades while offline, and when his device connect to Internet, the trade will be recieved by the Owner of this trade.  
-**Tigger**: Borrower's device is not connected to Internet currently, and he chooses to propose a trade to one of his friends  
+**Trigger**: Borrower's device is not connected to Internet currently, and he chooses to propose a trade to one of his friends  
 **Precondition**: Borrower has at least a DVD and a friend to trade with  
 **Postcondition**: Trades are sent to the owner of this trade  
 **Basic Flow**:  
@@ -44,7 +44,7 @@ Participating actor: Borrower
 **Test case**: testCacheOffline() in testOffline.java  
 **Participating actor**: Borrower  
 **Goal** : Borrower wants to check his friend's inventory while offline.  
-**Tigger** : Borrower's device is not connected to Internet currently, and he tries to browse in the inventories of his friends which he previous looked at.  
+**Trigger** : Borrower's device is not connected to Internet currently, and he tries to browse in the inventories of his friends which he previous looked at.  
 **Precondition**: Borrower clicked into one of his friends' inventory while offline  
 **Postcondition**: Inventory is showed to the borrower  
 **Basic Flow**:  

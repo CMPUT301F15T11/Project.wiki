@@ -61,7 +61,7 @@ None
 **Postcondition**: borrower receives a counter trade  
 **Basic Flow**:	  
 1. Owner declines a trade and offers a counter trade  
-2. System presents the borrower's inventory, and ask for DVDs Owner wants 
+2. System presents the borrower's inventory, and ask for DVDs Owner wants  
 3. Owner selects 0 or more DVDs in the inventory, and confirm  
 4. System sends the offer to borrower  
 **Exception**:	  

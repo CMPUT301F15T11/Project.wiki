@@ -1,52 +1,55 @@
-Use case Name: AddDVD  
-Use case label: UC01.01.01  
-Use Story: US01.01.01  
-Test case: testAdd() in testInventory.java  
-Participating actor: owner  
-Goal: Owner be able to add DVD  
-Trigger: Owner has one DVD adding to the inventory  
-Precondition: Owner needs to know the name of the DVD  
-Postcondition: DVD added to the DVD list  
-Basic Flow:  
+  
+##UC01.01.01
+**Use case Name**: AddDVD  
+**Use case label**: UC01.01.01  
+**Use Story**: US01.01.01  
+**Test case**: testAdd() in testInventory.java  
+**Participating actor**: owner  
+**Goal**: Owner be able to add DVD  
+**Trigger**: Owner has one DVD adding to the inventory  
+**Precondition**: Owner needs to know the name of the DVD  
+**Postcondition**: DVD added to the DVD list  
+**Basic Flow**:  
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on the top right corner and choose "Add"  
 4. System return the add interface  
 5. Owner enters information and click "save"  
 6. System saves information  
-Exception:  
+**Exception**:  
 5.1 If owner enters an empty name  
 5.2 If the name owner entered is same as any others  
 
-Use case Name: SeeDVDDetails  
-Use case label: UC01.02.01.  
-Use Story: US01.02.01  
-Test case: testSeeDetails() in testInventory.java  
-Participating actor: owner  
-Goal: Owner be able to view each DVD's details  
-Trigger: Owner can see the details of each DVD  
-Precondition: There is at least one DVD  
-Postcondition: Owner can see all details of one DVD which clicked  
-Basic Flow:    
+##UC01.02.01
+**Use case Name**: SeeDVDDetails  
+**Use case label**: UC01.02.01.  
+**Use Story**: US01.02.01  
+**Test case**: testSeeDetails() in testInventory.java  
+**Participating actor**: owner  
+**Goal**: Owner be able to view each DVD's details  
+**Trigger**: Owner can see the details of each DVD  
+**Precondition**: There is at least one DVD  
+**Postcondition**: Owner can see all details of one DVD which clicked  
+**Basic Flow**:    
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD name  
 4. System returns the details interface  
 5. Owner can see the details  
-Exception:  
+**Exception**:  
 No  
 
-
-Use case Name: AuthorityDVD  
-Use case label: UC01.03.01  
-Use Story: US01.03.01  
-Test case: testAuthority() in testInventory.java  
-Participating actor: owner  
-Goal: Owner be able to decide the item is public or private  
-Trigger: Owner wants others see the DVD or not  
-Precondition: There is at least one DVD and have authority to change  
-Postcondition: Changes to the item to be private or public  
-Basic Flow:  
+##UC01.03.01
+**Use case Name**: AuthorityDVD  
+**Use case label**: UC01.03.01  
+**Use Story**: US01.03.01  
+**Test case**: testAuthority() in testInventory.java  
+**Participating actor**: owner  
+**Goal**: Owner be able to decide the item is public or private  
+**Trigger**: Owner wants others see the DVD or not  
+**Precondition**: There is at least one DVD and have authority to change  
+**Postcondition**: Changes to the item to be private or public  
+**Basic Flow**:  
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD  
@@ -54,19 +57,20 @@ Basic Flow:
 5. Owner clicks on the top right corner and choose "Edit"  
 6. System returns the interface let Owner to edit  
 7. Owner choose "Yes" or "No" on the "Sharable" option  
-Exception:  
+**Exception**:  
 7 Error metioned if owner does not choose neither one  
 
-Use case Name: EditDVD  
-Use case label: UC01.04.01  
-Use Story: US01.04.01  
-Test case: testEditModify() in testInventory.java  
-Participating actor: owner  
-Goal: Owner be able to edit and mofify DVD  
-Trigger: Owner wants to make some changes to the DVD   
-Precondition: There is at least one DVD  
-Postcondition: Changes to the DVD information and save locally  
-Basic Flow:  
+##UC01.04.01
+**Use case Name**: EditDVD  
+**Use case label**: UC01.04.01  
+**Use Story**: US01.04.01  
+**Test case**: testEditModify() in testInventory.java  
+**Participating actor**: owner  
+**Goal**: Owner be able to edit and mofify DVD  
+**Trigger**: Owner wants to make some changes to the DVD   
+**Precondition**: There is at least one DVD  
+**Postcondition**: Changes to the DVD information and save locally  
+**Basic Flow**:  
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory    
 3. Owner clicks into one DVD  
@@ -74,21 +78,21 @@ Basic Flow:
 5. Owner can see the information and click on the top right corner "Edit"  
 6. System returns the edit interface  
 7. Owner clicks "save" after changing the information  
-Exception:  
+**Exception**:  
 No  
 
-
-Use case Name: DeleteDVD  
-Use case label: UC01.05.01  
-Use Story: US01.05.01  
-Test case: testDelete() in testInventory.java  
-Participating actor: owner  
-Goal: Owner be able to delete the item  
-Trigger: Owner can remove the DVD do not want  
-Precondition: There is at least one DVD  
-Postcondition: The save file should be removed from the system  
-Basic Flow:  
-First way:  
+##UC01.05.01 
+**Use case Name**: DeleteDVD  
+**Use case label**: UC01.05.01  
+**Use Story**: US01.05.01  
+**Test case**: testDelete() in testInventory.java  
+**Participating actor**: owner  
+**Goal**: Owner be able to delete the item  
+**Trigger**: Owner can remove the DVD do not want  
+**Precondition**: There is at least one DVD  
+**Postcondition**: The save file should be removed from the system  
+**Basic Flow**:  
+**First way**:  
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks into one DVD  
@@ -97,17 +101,17 @@ First way:
 6. System returns "Yes" or "No" interface  
 7. Owner clicks "Yes" to confirm or clicks "No" to disagree  
   
-Second way:  
+**Second way**:  
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner taps on the DVD wants to remove for a while  
 4. System returns a confirmation message appears  
 5. Owner clicks "Yes" to confirm or clicks "No" to disagree  
   
-Exception:  
+**Exception**:  
 There is at least one DVD  
 
-
+##UC01.06.01  
 Use case Name: CategoryDVD  
 Use case label: UC01.06.01  
 Use Story: US01.06.01  

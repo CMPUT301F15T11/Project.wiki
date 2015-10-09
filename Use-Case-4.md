@@ -2,10 +2,10 @@
 **Use case name**: OfferTrade  
 **Use case label**: UC04.01.01  
 **Use Story**: US04.01.01  
-**Test case**: offerTrade() in testTrade.java  
+**Test case**: testOfferTrade() in testTrade.java  
 **Participating actor**: borrower, friend  
 **Goal**: borrower is able to offer a trade with a friend  
-**Tigger** : borrower wants to offer a trade with a friend  
+**Trigger** : borrower wants to offer a trade with a friend  
 **Precondition**: borrower knows which DVD he/she wants  
 **Postcondition**: The offer sended to owner  
 **Basic Flow**:	  
@@ -20,10 +20,10 @@ None
 **Use case name**: NotifyTrade  
 **Use case label**: UC04.02.01  
 **Use Story**: US04.02.01  
-**Test case**: notifyTrade() in testTrade.java  
+**Test case**: testNotifyTrade() in testTrade.java  
 **Participating actor**: owner, borrower  
 **Goal**: owner is able to be notified of the trade  
-**Tigger** : borrower offers a trade  
+**Trigger** : borrower offers a trade  
 **Precondition**: owner has received the offer from borrower  
 **Postcondition**: None  
 **Basic Flow**:	  
@@ -38,7 +38,7 @@ None
 **Test case**: testDecideTrade() in testTrade.java  
 **Participating actor**: owner, borrower  
 **Goal**: Owner be able to accept or decline a trade  
-**Tigger**: trade between borrower and owner  
+**Trigger**: trade between borrower and owner  
 **Precondition**: borrower offers a trade  
 **Postcondition**: owner get a trade  
 **Basic Flow**:	  
@@ -50,18 +50,20 @@ None
 None  
 
 ##UC04.04.01 
-**Use case name**: CountDeclineTrade  
+**Use case name**: CounterTrade  
 **Use case label**: UC04.04.01  
 **Use Story**: US04.04.01  
-**Test case**:  testCountDecline() in testTrade.java  
-**Participating actor**: owner   
+**Test case**:  testCounterTrade() in testTrade.java  
+**Participating actor**: owner, borrower    
 **Goal**: Owner can offer a counter trade initialized with the items of the declined trade  
-**Tigger**: Owner can know how many trades  
-**Precondition**: None  
-**Postcondition**: Get counter results  
+**Trigger**: Owner declines original trade and wants to offer a counter trade to borrower  
+**Precondition**: owner declines a trade  
+**Postcondition**: borrower receives a counter trade  
 **Basic Flow**:	  
-1. User declines a trade  
-2. System returns the value record  
+1. Owner declines a trade and offers a counter trade  
+2. System presents the borrower's inventory, and ask for DVDs Owner wants 
+3. Owner selects 0 or more DVDs in the inventory, and confirm    
+4. System sends the offer to borrower  
 **Exception**:	  
 None  
 
@@ -72,7 +74,7 @@ None
 **Test case**:  testEditTrade() in testTrade.java  
 **Participating actor**: Borrower or Owner  
 **Goal** : Borrower or Owner be able to edit trade  
-**Tigger**: Borrower or Owner can edit trade  
+**Trigger**: Borrower or Owner can edit trade  
 **Precondition**: There is at least one trade  
 **Postcondition**: Trades be edited  
 **Basic Flow**:	  
@@ -89,7 +91,7 @@ None
 **Test case**:  testDeleteTrade() in testTrade.java  
 **Participating actor**: borrower  
 **Goal**: Borrower be able to delete trade  
-**Tigger**: Borrower does not want one trade record  
+**Trigger**: Borrower does not want one trade record  
 **Precondition**: There is at least one record  
 **Postcondition**: record deleted  
 **Basic Flow**:	  
@@ -106,7 +108,7 @@ None
 **Test case**:  testEmailTrade() in testTrade.java  
 **Participating actor**: Owner, borrower  
 **Goal**: Both parties can get email of trade records   
-**Tigger**: Easy for both parties to manage trade  
+**Trigger**: Easy for both parties to manage trade  
 **Precondition**: There is a trade  
 **Postcondition**: Get email of this trade  
 **Basic Flow**:  
@@ -124,7 +126,7 @@ None
 **Test case**: testBrowseOneWayTrade() in testTrade.java  
 **Participating actor**: Owner or borrower  
 **Goal** : Owner or borrower be able to browse all past and current trades include themself  
-**Tigger** : Easy for owner or borrower to see record  
+**Trigger** : Easy for owner or borrower to see record  
 **Precondition**: There is a trade  
 **Postcondition**: Browse all trades  
 **Basic Flow**:	  
@@ -143,7 +145,7 @@ None
 **Test case**: testBrowseAllTrade() in testTrade.java  
 **Participating actor**: Owner or borrower  
 **Goal** : Owner or borrower can browse all past and current trades as either borrower or owner  
-**Tigger**: Easy to organize trade records  
+**Trigger**: Easy to organize trade records  
 **Precondition**: There is at least one record  
 **Postcondition**: All records are displayed  
 **Basic Flow**:	  

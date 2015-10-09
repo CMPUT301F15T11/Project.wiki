@@ -1,5 +1,5 @@
 Here are the resources we read when building this application:  
-1. Project repos from former CMPUT301 classes.
+1. Project repos from former CMPUT301 classes  
 https://github.com/CMPUT301W15T02  
 https://github.com/CMPUT301W15T03  
 https://github.com/CMPUT301W15T05    

@@ -4,7 +4,7 @@
 **Use Story**: US10.01.01  
 **Test case**: testImageDownload() in testConfiguration.java  
 **Participating actor**: User  
-**Goal **: User be able to specify if download images or not  
+**Goal**: User be able to specify if download images or not  
 **Tigger** : User can config image download or not  
 **Precondition**: There is enough space to store image  
 **Postcondition**: Image store or not  
@@ -20,7 +20,7 @@ No
 **Use Story**: US10.02.01  
 **Test case**: testEditProfile() in testConfiguration.java  
 **Participating actor**: User  
-**Goal **: User be able to edit the profile  
+**Goal**: User be able to edit the profile  
 **Tigger** : User can do everything with the profile  
 **Precondition**: User has authority  
 **Postcondition**: Profile changed  

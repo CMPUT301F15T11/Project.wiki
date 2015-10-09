@@ -11,7 +11,7 @@ Basic Flow:
 1. Owner wants to track a person  
 2. System asks for name of the person  
 3. Owner enters the name  
-4. System search for this person, and presents him/her for owner  
+4. System search for this person, and presents his/her information to owner, also displays all the trades between owner and this friend on the screen.    
 Exception:	  
 4 If there are no matching person		  
 4.1 System displays an error	  

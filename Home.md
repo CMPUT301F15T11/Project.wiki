@@ -2,6 +2,10 @@
 This is a CMPUT 301 2015 fall term group project for team 11.  
 This project is working on Android Studio.
 
+  
+This is a DVD-exchanging application running on Android.  
+Users of this app could manage their inventory of DVDs and making exchanges with his friends.  
+
 ***
 
 Group member[6] {  

@@ -28,4 +28,4 @@
 ![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.028.jpg)
 ![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.029.jpg)
 ![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.030.jpg)
-![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard1.031.jpg)
+![](https://github.com/CMPUT301F15T11/Project/blob/XiZhang/Storyboard/project1Storyboard.031.jpg)

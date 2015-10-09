@@ -1,25 +1,25 @@
-Dingkai Liang{
+Dingkai Liang{  
 All JUnit Tests  
 }
 
-Wei Song{
+Wei Song{  
    All Use case  
-}
+}  
+   
+Jiaxuan Yue{  
+xml composing  
+}  
   
-Jiaxuan Yue{
-xml composing
-}
+Xi Zhang{  
+xml composing  
+All storyboards  
+}  
+    
+Qingdai Du{  
+Releasing plan  
+Glossary  
+}  
   
-Xi Zhang{
-xml composing
-All storyboards
-}
-  
-Qingdai Du{
-Releasing plan
-Glossary
-}
-
 Zhaorui Chen{  
   Task Plan and Assign  
   UI prototyping and designing  

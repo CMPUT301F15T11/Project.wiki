@@ -1,6 +1,6 @@
 ##UC09.01.01
 **Use case Name**: PushMakeOffline  
-**Use case label**: UC09.01.01
+**Use case label**: UC09.01.01  
 **Use Story**: US09.01.01  
 **Test case**: testMakeOffline() in testOffline.java  
 **Participating actor**: Owner  

@@ -1,0 +1,87 @@
+Use case name: Track  
+Use case label: UC02.01.01  
+Use Story: US02.01.01  
+Test case: testTrack() in testFriends.java  
+Participating actor: Owner  
+Goal : Owner is able to track a known person  
+Tigger : Owner want to track a known person  
+Precondition: Owner knows the name of the person who the owner want to tracked  
+Postcondition: Owner tracked this person  
+Basic Flow:	  
+1. Owner wants to track a person  
+2. System asks for name of the person  
+3. Owner enters the name  
+4. System search for this person, and presents him/her for owner  
+Exception:	  
+4 If there are no matching person		  
+4.1 System displays an error	  
+4.2 System returns to step 2  
+
+
+Use case name: AddFriend  
+Use case label: UC02.02.01  
+Use Story: US02.02.01  
+Test case: testAddFriend() in testFriends.java  
+Participating actor: Owner  
+Goal : Owner is able to add friends  
+Tigger : Owner wants to add a person as friend  
+Precondition: Owner knows this person and has tracked him/her  
+Postcondition: Owner added the person as friend  
+Basic Flow:	  
+1. Owner wants to add a person as friend  
+2. System add this person to owner's friends list  
+Exception:	  
+None  
+
+
+Use case name: RemoveFriend  
+Use case label: UC02.03.01  
+Use Story: US02.03.01  
+Test case: testRemoveFriend() in testFriends.java  
+Participating actor: Owner, Friend  
+Goal : Owner is able to remove a friend  
+Tigger : Owner wants to remove a friend in friend list  
+Precondition: None  
+Postcondition: Owner removed the friend from friend list  
+Basic Flow:	  
+1. Owner wants to remove a friend as friend in friend list  
+2. System presents a confirmation message  
+3. Owner confirm  
+4. System remove friend from friend list   
+Exception:	  
+3 If owner did not confirm, system cancels removing activity  
+
+
+Use case name: CreateProfile  
+Use case label: UC02.04.01  
+Use Story: US02.04.01  
+Test case: testCreateProfile() in testFriends.java  
+Participating actor: User  
+Goal : User is able to have a profile  
+Tigger : User first time log in   
+Precondition: User has no profie yet  
+Postcondition: User had a profile  
+Basic Flow:	  
+1. System asks for name, contact infrmation and city of user  
+2. User enter information  
+3. System creates profile for user recording information  
+Exception:	 
+2 If user's name already exsits in system  
+2.1 System displays an error  
+2.2 System returns to step 1  
+
+
+Use case name: ViewProfile  
+Use case label: UC02.05.01  
+Use Story: US02.05.01  
+Test case: viewProfile() in testFriends.java  
+Participating actor: User  
+Goal : User is able to view profile of anyone  
+Tigger : User wants to view profile of another user  
+Precondition: User knows the name of target user or target user is in user's friend list  
+Postcondition: The target profile is present  
+Basic Flow:	  
+1. User track the person, and want to see profile  
+2. System presents the profile of the person  
+Exception:  
+None  

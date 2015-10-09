@@ -20,6 +20,7 @@ Basic Flow:
 10. System saves the added photos  
 Exception:  
 10 Check the format of the photo  
+
 Use case Name: ViewPhoto  
 Use case label: UC06.02.01  
 Use Story: US06.02.01  
@@ -40,6 +41,7 @@ Basic Flow:
 8. System returns all uploaded photos  
 Exception:  
 No  
+
 Use case Name: DeletePhoto  
 Use case label: UC06.03.01  
 Use Story: US06.03.01  
@@ -63,6 +65,7 @@ Basic Flow:
 11. Owner choose "Yes" to delete or choose "No" to cancel  
 Exception:  
 No  
+
 Use case Name: PhotoSize  
 Use case label: UC06.04.01  
 Use Story: US06.04.01  
@@ -77,6 +80,7 @@ Basic Flow:
 2. System save the receipt image in local  
 Exception:  
 No  
+
 Use case Name: DownloadPhoto  
 Use case label: UC06.05.01  
 Use Story: US06.05.01  

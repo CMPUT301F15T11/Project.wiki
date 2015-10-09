@@ -23,7 +23,7 @@
 **Use Story**: US03.01.02  
 **Test case**:  testSearchByCategory() in testSearch.java  
 **Participating actor**: Borrower  
-**Goal **: Borrower be able to search category of friends  
+**Goal**: Borrower be able to search category of friends  
 **Tigger** : Borrower can see friends' inventory  
 **Precondition**: Has at least one friend  
 **Postcondition**: View friend's DVD  
@@ -41,8 +41,8 @@
 **Use Story**: US03.01.03  
 **Test case**:  testSearchByText in testSearch.java  
 **Participating actor**: borrower  
-**Goal **: Borrower be able to search by given the textual query  
-**Tigger **: View friend's DVD  
+**Goal**: Borrower be able to search by given the textual query  
+**Tigger**: View friend's DVD  
 **Precondition**: At least one friend in friend list  
 **Postcondition**: View friend's DVD  
 **Basic Flow**:	   
@@ -60,8 +60,8 @@
 **Use Story**: US03.02.01    
 **Test case**:  testSearchShared in testSearch.java  
 **Participating actor**: owner, borrower  
-**Goal **: Borrower be able to search publicly shared DVD from owner  
-**Tigger **: Borrower can see owner's inventory  
+**Goal**: Borrower be able to search publicly shared DVD from owner  
+**Tigger**: Borrower can see owner's inventory  
 **Precondition**: Owner has at least one public DVD  
 **Postcondition**: View owner's DVD  
 **Basic Flow**:  

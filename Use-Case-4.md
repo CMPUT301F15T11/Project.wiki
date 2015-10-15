@@ -14,7 +14,8 @@
 3. Borrower selects 0 or more DVDs in the inventory, and comfirm  
 4. System sends the offer  
 **Exception**:	  
-None  
+1 There is no DVD in friend's inventory   
+2 There is no borrower  
 
 ##UC04.02.01
 **Use case name**: NotifyTrade  
@@ -29,7 +30,7 @@ None
 **Basic Flow**:	  
 1. System notify owner there is a offer of trade  
 **Exception**:	  
-None  
+1 Something goes wrong with the notify system  
 
 ##UC04.03.01 
 **Use case name**: DecideTrade  
@@ -47,7 +48,8 @@ None
 3. Owner decides to accept or decline  
 4. System saves trade if owner accepts  
 **Exception**:	 
-None  
+2 Something goes wrong with the notify system  
+3 Owner does not accept
 
 ##UC04.04.01 
 **Use case name**: CounterTrade  
@@ -65,7 +67,7 @@ None
 3. Owner selects 0 or more DVDs in the inventory, and confirm  
 4. System sends the offer to borrower  
 **Exception**:	  
-None  
+2 No DVD in borrower's inventory  
 
 ##UC04.05.01  
 **Use case name**: EditTrade  
@@ -99,7 +101,7 @@ None
 2. Borrower or owner click "Delete" to delete  
 3. System delete the trade record  
 **Exception**:	  
-None  
+2 No record  
 
 ##UC04.07.01 
 **Use case name**: EmailTrade  
@@ -136,7 +138,9 @@ None
 4. Owner or borrower chooses "As owner" or "As borrower"  
 5. System returns a list of records  
 **Exception**:	  
-None  
+4 Owner or borrower chooses nothing  
+5 No records record before  
+
 
 ##UC04.09.01
 **Use case name**: BrowseAllTrade  
@@ -155,4 +159,5 @@ None
 4. Owner or borrower chooses "All"  
 5. System returns a list of records  
 **Exception**:	  
-None  
+4 Owner or borrower chooses nothing  
+5 No records record before 

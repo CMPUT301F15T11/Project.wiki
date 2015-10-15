@@ -37,7 +37,7 @@
 4. System returns the details interface  
 5. Owner can see the details  
 **Exception**:  
-No  
+3 There is no DVD
 
 ##UC01.03.01
 **Use case Name**: AuthorityDVD  
@@ -58,7 +58,8 @@ No
 6. System returns the interface let Owner to edit  
 7. Owner choose "Yes" or "No" on the "Sharable" option  
 **Exception**:  
-7 Error metioned if owner does not choose neither one  
+3 There is no DVD
+7 Error metioned if owner does not choose either one  
 
 ##UC01.04.01
 **Use case Name**: EditDVD  
@@ -79,7 +80,8 @@ No
 6. System returns the edit interface  
 7. Owner clicks "save" after changing the information  
 **Exception**:  
-No  
+3 There is no DVD
+7 Owner forgets to click "save"
 
 ##UC01.05.01 
 **Use case Name**: DeleteDVD  
@@ -109,7 +111,8 @@ No
 5. Owner clicks "Yes" to confirm or clicks "No" to disagree  
   
 **Exception**:  
-There is at least one DVD  
+3 There is at least one DVD 
+3.1 Owner taps on the screen too quickly 
 
 ##UC01.06.01  
 **Use case Name**: CategoryDVD  
@@ -131,4 +134,5 @@ There is at least one DVD
 7. Owner chooses the category the DVD belongs to  
   
 **Exception**:  
+3 There is no DVD
 7 Error metioned of owner chooses nothing  

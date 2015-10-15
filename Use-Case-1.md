@@ -17,8 +17,8 @@
 5. Owner enters information and click "save"  
 6. System saves information  
 **Exception**:  
-5.1 If owner enters an empty name, system displays in the screen--"Please enter your name".  
-5.2 If the name owner entered is same as any others, system displays in the screen--"Someone else has used this name, please change another one".  
+5 If owner enters an empty name, system displays in the screen--"Please enter your name".  
+5 If the name owner entered is same as any others, system displays in the screen--"Someone else has used this name, please change another one".  
 
 ##UC01.02.01
 **Use case Name**: SeeDVDDetails  

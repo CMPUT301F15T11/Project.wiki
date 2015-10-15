@@ -58,7 +58,7 @@
 6. System returns the interface let Owner to edit  
 7. Owner choose "Yes" or "No" on the "Sharable" option  
 **Exception**:  
-3 There is no DVD
+3 There is no DVD  
 7 Error metioned if owner does not choose either one  
 
 ##UC01.04.01
@@ -80,7 +80,7 @@
 6. System returns the edit interface  
 7. Owner clicks "save" after changing the information  
 **Exception**:  
-3 There is no DVD
+3 There is no DVD  
 7 Owner forgets to click "save"
 
 ##UC01.05.01 
@@ -111,7 +111,7 @@
 5. Owner clicks "Yes" to confirm or clicks "No" to disagree  
   
 **Exception**:  
-3 There is at least one DVD 
+3 There is at least one DVD  
 3.1 Owner taps on the screen too quickly 
 
 ##UC01.06.01  
@@ -134,5 +134,5 @@
 7. Owner chooses the category the DVD belongs to  
   
 **Exception**:  
-3 There is no DVD
+3 There is no DVD  
 7 Error metioned of owner chooses nothing  

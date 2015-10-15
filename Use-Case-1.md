@@ -17,8 +17,8 @@
 5. Owner enters information and click "save"  
 6. System saves information  
 **Exception**:  
-5.1 If owner enters an empty name  
-5.2 If the name owner entered is same as any others  
+5.1 If owner enters an empty name, system displays in the screen--"Please enter your name".  
+5.2 If the name owner entered is same as any others, system displays in the screen--"Someone else has used this name, please change another one".  
 
 ##UC01.02.01
 **Use case Name**: SeeDVDDetails  
@@ -37,7 +37,7 @@
 4. System returns the details interface  
 5. Owner can see the details  
 **Exception**:  
-3 There is no DVD
+3 There is no DVD, system displays in screen--"Oops, no DVD's in your inventory".  
 
 ##UC01.03.01
 **Use case Name**: AuthorityDVD  
@@ -58,8 +58,8 @@
 6. System returns the interface let Owner to edit  
 7. Owner choose "Yes" or "No" on the "Sharable" option  
 **Exception**:  
-3 There is no DVD  
-7 Error metioned if owner does not choose either one  
+3 There is no DVD, system displays in screen--"Oops, no DVD's in your inventory".   
+7 Owner did not choose either one, system displays in screen--"You have to choose the sharable option.  
 
 ##UC01.04.01
 **Use case Name**: EditDVD  
@@ -80,8 +80,8 @@
 6. System returns the edit interface  
 7. Owner clicks "save" after changing the information  
 **Exception**:  
-3 There is no DVD  
-7 Owner forgets to click "save"
+3 There is no DVD, system displays in screen--"Oops, no DVD's in your inventory".  
+7 Owner forgets to click "save", system displays in screen--"Are you sure to quit? All your changes will not be saved.".  
 
 ##UC01.05.01 
 **Use case Name**: DeleteDVD  
@@ -111,8 +111,8 @@
 5. Owner clicks "Yes" to confirm or clicks "No" to disagree  
   
 **Exception**:  
-3 There is at least one DVD  
-3.1 Owner taps on the screen too quickly 
+3 There is no DVD in the inventory, system displays in screen--"Oops, no DVDs in your inventory".  
+3 Owner taps on the screen too quickly, system will count the clicks as single click and bring owner to the details of this DVD.  
 
 ##UC01.06.01  
 **Use case Name**: CategoryDVD  
@@ -134,5 +134,5 @@
 7. Owner chooses the category the DVD belongs to  
   
 **Exception**:  
-3 There is no DVD  
-7 Error metioned of owner chooses nothing  
+3 There is no DVD in the inventory, system displays in screen--"Oops, no DVDs in your inventory".  
+7 Owner didn't choose the category, system displays in screen--"Each DVD should belong to one category".  

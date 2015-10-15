@@ -20,8 +20,8 @@
 9. User clicks add button to add photos  
 10. System saves the added photos  
 **Exception**:  
-9 No photo in local storage  
-10 Check the format of the photo  
+9 No photo in local storage, system returns an empty photo list  
+10 Check the format of the photo, system returns "Invalid format"  
 
 ##UC06.02.01
 **Use case Name**: ViewPhoto  
@@ -43,7 +43,7 @@
 7. Owner clicks on the photo area  
 8. System returns all uploaded photos  
 **Exception**:  
-8 No photo uploaded before  
+8 No photo uploaded before, system returns an empty photo list  
 
 ##UC06.03.01
 **Use case Name**: DeletePhoto  
@@ -68,8 +68,8 @@
 10. System returns a confirmation message appears  
 11. Owner choose "Yes" to delete or choose "No" to cancel  
 **Exception**:  
-3 No DVD
-9 No photo uploaded before  
+3 No DVD, system returns an empty DVD list  
+9 No photo uploaded before, system returns an empty photo list  
 
 ##UC06.04.01
 **Use case Name**: PhotoSize  
@@ -85,7 +85,7 @@
 1. Borrower clicks into owner's profile  
 2. System save the receipt image in local  
 **Exception**:  
-2 No enough space for receipt image  
+2 No enough space for receipt image, system returns "No More Space"  
 
 ##UC06.05.01
 **Use case Name**: DownloadPhoto  
@@ -103,5 +103,6 @@
 3. Borrower taps on the photo wants to save and choose "Yes" or "No" for the photo downloads  
 4. System store the owner's photo in borrow's local space  
 **Exception**:  
-3 No photo to be downloaded
-4 Not enough storage space  
+3 No photo to be downloaded, system downloads nothing  
+4 Not enough storage space, system returns "No More Space"  
+

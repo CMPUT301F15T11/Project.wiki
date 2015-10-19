@@ -12,7 +12,8 @@
 1. User set up download images or not  
 2. System stores in the memory space  
 **Exception**:  
-2 Not enough memory space, system returns "No More Space"  
+2 Not enough memory space  
+2.1 system returns "No More Space"  
 
 ##UC10.02.01
 **Use case Name**: EditProfile  
@@ -28,4 +29,5 @@
 1. User changes the profile  
 2. System stores the changes  
 **Exception**:  
-2 No changes made, system returns nothing  
+2 No changes made  
+2.1 system returns nothing  

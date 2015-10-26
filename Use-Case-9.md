@@ -14,7 +14,8 @@
 3. Owner's device is connected to Internet  
 4. System pushes the changes to the inventory online  
 **Exceptions**:  
-4. System cannot reach to its database online, it displays an "Connection Error" and try later  
+4. System cannot reach to its database online  
+4.1 it displays an "Connection Error" and try later  
 
 ##UC09.02.01
 **Use case Name**: PushTradeOffline  
@@ -33,9 +34,12 @@ Participating actor: Borrower
 4. System pushes trade online  
 5. Owner of this trade recieves the trade proposal  
 **Exception**:  
-1. Borrower don't have a friend, system displays "You don't have a friend to trade with"  
-1. Borrower don't have a DVD, system displays "You don't have a DVD to trade with"  
-4. System cannot reach to its database online, it displays an "Connection Error" and try later  
+1. Borrower don't have a friend  
+1.1 system displays "You don't have a friend to trade with"  
+1. Borrower don't have a DVD  
+1.2 system displays "You don't have a DVD to trade with"  
+4. System cannot reach to its database online  
+4.1 it displays an "Connection Error" and try later  
 
 ##UC09.01.03 
 **Use case name**: CacheOffline  
@@ -55,4 +59,6 @@ Participating actor: Borrower
 5. Borrower is diaplayed with this inventory  
 **Exception**:  
 1. Borrower don't have a friend  
-4. System cannot retrieve this file, system displays "cache file not found"   
+1.1 System displays an empty friend list
+4. System cannot retrieve this file  
+4.1 system displays "cache file not found"   

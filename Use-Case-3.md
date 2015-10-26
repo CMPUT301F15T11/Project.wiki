@@ -14,8 +14,10 @@
 3. Borrower clicks into one friend's inventory  
 4. System returns the interface of friend's DVD list  
 **Exception**:	  
-1 There is no matching inventory name, System displays nothing  
-1 Empty string , System displays an error -- "You entered nothing"  
+1 There is no matching inventory name  
+1.1 System displays nothing  
+1 Empty string  
+1.2 System displays an error -- "You entered nothing"  
 
 ##UC03.01.02
 **Use case name**: SearchByCategory  
@@ -33,7 +35,8 @@
 3. Borrower clicks into one firend's inventory  
 4. System returns the interface of friend's DVD list  
 **Exception**:	  
-1 Empty String, System displays an error -- "You entered nothing"  
+1 Empty String  
+1.1 System displays an error -- "You entered nothing"  
 
 ##UC03.01.03  
 **Use case name**: SearchByTextQuery   
@@ -51,8 +54,10 @@
 3. Borrower clicks into one firend's inventory  
 4. System returns the interface of friend's DVD list  
 **Exception**:	  
-1 There is no matching text, System returns nothing  
-1 Empty string, System displays an error -- "You entered nothing"  
+1 There is no matching text  
+1.1 System returns nothing  
+1 Empty string  
+1.2 System displays an error -- "You entered nothing"  
 
 ##UC03.02.01
 **Use case name**: SearchShared  
@@ -70,5 +75,6 @@
 3. Borrower clicks into one firend's inventory  
 4. System returns the interface of friend's DVD list  
 **Exception**:	  
-1 Empty String, System displays an error -- "You entered nothing"  
+1 Empty String  
+1.1 System displays an error -- "You entered nothing"  
 	

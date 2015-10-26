@@ -32,7 +32,8 @@
 1. Owner wants to add a person as friend  
 2. System add this person to owner's friends list  
 **Exception**:	  
-1 There is no friend, system displays--"You don't have any friend"  
+1 There is no friend, system displays  
+1.1 "You don't have any friend"  
 
 ##UC02.03.01
 **Use case name**: RemoveFriend  
@@ -50,8 +51,10 @@
 3. Owner confirm  
 4. System remove friend from friend list   
 **Exception**:	  
-3 If owner did not confirm, system cancels remove action    
-4 There is no friend, system displays--"You don't have any friend"  
+3 If owner did not confirm  
+3.1 system cancels remove action    
+4 There is no friend  
+4.1 system displays--"You don't have any friend"  
 
 ##UC02.04.01
 **Use case name**: CreateProfile  
@@ -68,7 +71,8 @@
 2. User enter information  
 3. System creates profile for user recording information  
 **Exception**:	 
-2 If user's name already exsits in system, System displays an error--"You have already have this username"  
+2 If user's name already exsits in system  
+2.1 System displays an error--"You have already have this username"  
 
 
 ##UC02.05.01
@@ -85,4 +89,5 @@
 1. User track the person, and want to see profile  
 2. System presents the profile of the person  
 **Exception**:  
-2 This friend does not have a profile, system displays his username only    
+2 This friend does not have a profile  
+2.1 system displays his username only    

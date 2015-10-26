@@ -13,7 +13,7 @@
 2. System stores in the memory space  
 **Exception**:  
 2 Not enough memory space  
-2.1 system returns "No More Space"  
+2.1 system returns "Memory out of space"  
 
 ##UC10.02.01
 **Use case Name**: EditProfile  

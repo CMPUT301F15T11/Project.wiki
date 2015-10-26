@@ -19,8 +19,8 @@ Qingdai Du{
 uml drawing  
 }
 
-Zhaorui Chen{
-Task Plan and Assign
-uml sketching
-uml drawing
+Zhaorui Chen{  
+Task Plan and Assign  
+uml sketching  
+uml drawing  
 }

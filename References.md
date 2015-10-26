@@ -5,3 +5,5 @@ https://github.com/CMPUT301W15T03
 https://github.com/CMPUT301W15T05    
 https://github.com/CMPUT301W15T06  
 https://github.com/CMPUT301W15T09  
+
+2. Open-source coursewares from eclass and labs  

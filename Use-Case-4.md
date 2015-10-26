@@ -14,8 +14,10 @@
 3. Borrower selects 0 or more DVDs in the inventory, and comfirm  
 4. System sends the offer  
 **Exception**:	  
-1 There is no DVD in friend's inventory, system returns an empty list  
-2 There is no borrower, system returns "No borrower"  
+1 There is no DVD in friend's inventory  
+1.1 system returns an empty list  
+2 There is no borrower  
+2.1 system returns "No borrower"  
 
 ##UC04.02.01
 **Use case name**: NotifyTrade  
@@ -30,7 +32,8 @@
 **Basic Flow**:	  
 1. System notify owner there is a offer of trade  
 **Exception**:	  
-1 Something goes wrong with the notify system -- "System error"  
+1 Something goes wrong with the notify system  
+1.1 System displays "System Error -- Notification"   
 
 ##UC04.03.01 
 **Use case name**: DecideTrade  
@@ -48,8 +51,10 @@
 3. Owner decides to accept or decline  
 4. System saves trade if owner accepts  
 **Exception**:	 
-2 Something goes wrong with the notify system -- "System error"  
-3 Owner does not accept, system returns "Trade unsuccessfully"  
+2 Something goes wrong with the notify system
+2.1 "System error"  
+3 Owner does not accept  
+3.1 system returns "Trade unsuccessfully"  
 
 ##UC04.04.01 
 **Use case name**: CounterTrade  
@@ -67,7 +72,8 @@
 3. Owner selects 0 or more DVDs in the inventory, and confirm  
 4. System sends the offer to borrower  
 **Exception**:	  
-2 No DVD in borrower's inventory, system returns an empty list  
+2 No DVD in borrower's inventory  
+2.1 system returns an empty list  
 
 ##UC04.05.01  
 **Use case name**: EditTrade  
@@ -83,7 +89,8 @@
 1. System records the trade  
 2. Borrower or owner click "Edit" to edit  
 **Exception**:	  
-1 No record, system returns an empty record list  
+1 No record  
+1.1 system returns an empty record list  
 
 
 ##UC04.06.01
@@ -101,7 +108,8 @@
 2. Borrower or owner click "Delete" to delete  
 3. System delete the trade record  
 **Exception**:	  
-2 No record, system returns an empty record list  
+2 User has no trade record  
+2.1 system returns an empty record list  
 
 ##UC04.07.01 
 **Use case name**: EmailTrade  
@@ -119,7 +127,8 @@
 3. System sends emails to both  
 4. Both get email  
 **Exception**:	  
-2 Invalid email address format, system returns "Invalid email"  
+2 Invalid email address format  
+2.1 system returns "Invalid email"  
 
 ##UC04.08.01
 **Use case name**: BrowseOneWayTrade  
@@ -138,8 +147,10 @@
 4. Owner or borrower chooses "As owner" or "As borrower"  
 5. System returns a list of records  
 **Exception**:	  
-4 Owner or borrower chooses nothing, system returns "Select one"  
-5 No records record before, system returns an empty record list  
+4 Owner or borrower chooses nothing  
+4.1 system returns "Select one"  
+5 No records record before  
+5.1 system returns an empty record list  
 
 
 ##UC04.09.01
@@ -159,5 +170,7 @@
 4. Owner or borrower chooses "All"  
 5. System returns a list of records  
 **Exception**:	  
-4 Owner or borrower chooses nothing, system returns "Select one"  
-5 No records record before, system returns an empty record list  
+4 Owner or borrower chooses nothing  
+4.1 system returns "Select one"  
+5 No records record before  
+5.1 system returns an empty record list  

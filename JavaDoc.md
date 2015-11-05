@@ -1,1 +1,1 @@
-[https://github.com/CMPUT301F15T11/Project/blob/master/doc/javadoc/index.html](JavaDoc)
+[Javadoc](https://github.com/CMPUT301F15T11/Project/blob/master/doc/javadoc/index.html)

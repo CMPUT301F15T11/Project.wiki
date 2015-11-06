@@ -1,13 +1,12 @@
-For project part4, we have implemented Use Case 1, 2, 3, most of 6 and most of 10.  
+For project part4, we have implemented Use Case 1, 2, 3, and most of 10.  
   
 ## For the Entire Project:  
-Relevant Classes are:  
+### Relevant Classes are:  
 DataManagerController  
 Cache  
 ContextUtil  
 User  
 SimulatedDatabase  
-&  
 MyObserver interface  
 BaseActivity  
 MainActivity  
@@ -53,18 +52,6 @@ DVDController
 SearchDialog  
 BrowseInventActivity  
 CategoryActivity  
-  
-## For Use Case 6 Photographs (Only the first 4 user stories)  
-### Models:  
-Gallery  
-DVD  
-### Controllers:  
-GalleryController  
-DVDController  
-### ### Views:  
-DVDInfoActivity  
-PhotoActivity  
-DisplayPhotoActivity  
   
 ## For Use Case 10 Configuration (Only the second user story)  
 ### Model:  

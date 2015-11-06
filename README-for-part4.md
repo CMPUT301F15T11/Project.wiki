@@ -70,7 +70,7 @@ MyProfileActivity
 3. We have provided some error dialogs in case that user input unexpected values.  
 4. We have provided a satisfying UI for every one to use, and that's the reason why we used fragments in Activities.  
 5. We have included UML in doc folder. The UML is updated since part3. For those classes which have not been implemented yet, we leave them the same as in part3 (e.g all classes for Trades). We are sorry for having too many lines in UML. We will try to organize them soon.  
-6. For other requirements for part4, please move to other wiki pages for details.  
+6. We have removed any irrelevant tests and mock tests for our app generated in part2, please inform us if you also need to see those mock tests for those unfinished use cases.  
 7. It is better to get to know how our app works, by watching the following video demos.  
   UseCase1    
   https://www.youtube.com/watch?v=vkdRSojmQdI  

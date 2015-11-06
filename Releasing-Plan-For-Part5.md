@@ -3,8 +3,8 @@ Reading week
 **Goal:** Finish Use Case 4 and 6  
   
 **Work Assign:**  
-Code: dingkai  
-test and UI: zhaorui, wsong1  
+Code and UI: dingkai, zhaorui  
+test: wsong1    
 UML: jiaxuan, qingdai  
 Javadoc: xzhang9, qingdai  
   
@@ -12,8 +12,8 @@ Javadoc: xzhang9, qingdai
 **Goal:** Debugging and Finish all use case  
 
 **Work Assign:**  
-Code: dingkai   
-test and UI: zhaorui, wsong1  
+Code: dingkai zhaorui    
+test: wsong1  
 UML: jiaxuan, qingdai  
 Javadoc: xzhang9, qingdai  
   

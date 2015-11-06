@@ -1,6 +1,4 @@
-Reuse:  
-
-Reference:  
+### Reuse of others code:
   
 http://stackoverflow.com/questions/9224056/android-bitmap-to-base64-string  
   

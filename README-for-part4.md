@@ -44,7 +44,7 @@ FriendProfileActivity
 FriendInventoryActivity  
 FriendInventoryDialog  
   
-## For Use Case 4 Browse/Search  
+## For Use Case 3 Browse/Search  
 ### Controllers:  
 InventoryController  
 DVDController  

@@ -74,16 +74,16 @@ MyProfileActivity
 7. It is better to get to know how our app works, by watching the following video demos.  
 UseCase1    
 https://www.youtube.com/watch?v=vkdRSojmQdI  
-  
+
 UseCase2  
 https://www.youtube.com/watch?v=LXPgqpWCWRw  
-  
+
 UseCase3  
 https://www.youtube.com/watch?v=W_VFqgs7j2w  
-  
+
 UseCase10  
 https://www.youtube.com/watch?v=Hc7HwqPllZM  
-  
+
 8. There might be some misunderstanding of the requirements, as well as some inevitable errors, please advise.  
   
 Thank you for reading this. Hope you have a great experience with our app.  

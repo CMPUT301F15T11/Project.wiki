@@ -72,6 +72,18 @@ MyProfileActivity
 5. We have included UML in doc folder. The UML is updated since part3. For those classes which have not been implemented yet, we leave them the same as in part3 (e.g all classes for Trades). We are sorry for having too many lines in UML. We will try to organize them soon.  
 6. For other requirements for part4, please move to other wiki pages for details.  
 7. It is better to get to know how our app works, by watching the following video demos.  
+UseCase1    
+https://www.youtube.com/watch?v=vkdRSojmQdI  
+  
+UseCase2  
+https://www.youtube.com/watch?v=LXPgqpWCWRw  
+  
+UseCase3  
+https://www.youtube.com/watch?v=W_VFqgs7j2w  
+  
+UseCase10  
+https://www.youtube.com/watch?v=Hc7HwqPllZM  
+  
 8. There might be some misunderstanding of the requirements, as well as some inevitable errors, please advise.  
   
 Thank you for reading this. Hope you have a great experience with our app.  

@@ -40,7 +40,8 @@ As an owner or borrower, I will have a profile where by my contact information a
 
 US02.05.01  
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
-Browse Search Inventories of Friends
+
+## Browse Search Inventories of Friends
 
 US03.01.01  
 As an borrower, I want to search the inventories of my friends.
@@ -80,9 +81,44 @@ US03.08.01
 As an owner or borrower, I can browse all past and current trades involving me.
 
 US03.09.01  
-As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
 
+## Trade with Friends  
 
+US04.01.01  
+
+As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.  
+
+US04.02.01  
+
+As an owner, when a borrower offers a trade I will be notified of the trade.  
+
+US04.03.01  
+
+As an owner, I can accept or decline a trade.  
+
+US04.04.01  
+As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.  
+
+US04.05.01  
+
+As a borrower or owner, when composing a trade or counter-trade I can edit the trade.  
+
+US04.06.01  
+
+As a borrower, when composing a trade or counter-trade I can delete the trade  
+
+US04.07.01  
+
+As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
+
+US04.08.01  
+
+As an owner or borrower, I can browse all past and current trades involving me.  
+
+US04.09.01  
+
+As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
 
 ##Photographs of DVDs
 

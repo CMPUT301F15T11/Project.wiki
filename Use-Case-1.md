@@ -16,8 +16,8 @@
 4. System returns the list view  
 5. Owner clicks on "Add New!"  
 6. System returns the interface of adding DVD  
-5. Owner enters information and click "save"  
-6. System saves information  
+7. Owner enters information and click "save"  
+8. System saves information  
 **Exception**:  
 5 If owner enters an empty name  
 5.1 system displays in the screen--"Please enter your name".  
@@ -38,8 +38,9 @@
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD name  
-4. System returns the details interface  
-5. Owner can see the details  
+4. System returns the options  
+5. Owner choose "CHECK THIS DVD"  
+6. System returns the details of the DVD  
 **Exception**:  
 3 There is no DVD  
 3.1 system displays in screen--"Oops, no DVD's in your inventory".  
@@ -58,15 +59,13 @@
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD  
-4. System returns the details of DVD  
-5. Owner clicks on the top right corner and choose "Edit"  
-6. System returns the interface let Owner to edit  
-7. Owner choose "Yes" or "No" on the "Sharable" option  
+4. System returns the options  
+5. Owner clicks on the "EDIT THIS DVD"  
+6. System returns the interface let owner to edit  
+7. Owner check or not check the checkbox beside the "Shareable"  
 **Exception**:  
-3 There is no DVD  
-3.1 system displays in screen--"Oops, no DVD's in your inventory".   
-7 Owner did not choose either one  
-7.1 system displays in screen--"You have to choose the sharable option.  
+7 Owner did not check checkbox  
+7.1 System sets to not shareable default  
 
 ##UC01.04.01
 **Use case Name**: EditDVD  
@@ -79,18 +78,16 @@
 **Precondition**: There is at least one DVD  
 **Postcondition**: Changes to the DVD information and save locally  
 **Basic Flow**:  
-1. Owner clicks on "Inventory" from the main manu  
+1. Owner clicks on "Inventory" from the main menu  
 2. System returns the interface of the inventory    
-3. Owner clicks into one DVD  
-4. System returns the details interface of the DVD   
-5. Owner can see the information and click on the top right corner "Edit"  
-6. System returns the edit interface  
+3. Owner clicks on one DVD  
+4. System returns the options  
+5. Owner clicks on the "EDIT THIS DVD"  
+6. System returns the interface let owner to edit  
 7. Owner clicks "save" after changing the information  
+8. System saves the information  
 **Exception**:  
-3 There is no DVD  
-3.1 system displays in screen--"Oops, no DVD's in your inventory".  
-7 Owner forgets to click "save"  
-7.1 system displays in screen--"Are you sure to quit? All your changes will not be saved.".  
+no exception  
 
 ##UC01.05.01 
 **Use case Name**: DeleteDVD  
@@ -103,27 +100,14 @@
 **Precondition**: There is at least one DVD  
 **Postcondition**: The save file should be removed from the system  
 **Basic Flow**:  
-**First way**:  
-1. Owner clicks on "Inventory" from the main manu  
+1. Owner clicks on "Inventory" from the main menu  
 2. System returns the interface of the inventory  
-3. Owner clicks into one DVD  
-4. System returns the details of the DVD  
-5. Owner clicks "Remove" on the top right corner  
-6. System returns "Yes" or "No" interface  
-7. Owner clicks "Yes" to confirm or clicks "No" to disagree  
-  
-**Second way**:  
-1. Owner clicks on "Inventory" from the main manu  
-2. System returns the interface of the inventory  
-3. Owner taps on the DVD wants to remove for a while  
-4. System returns a confirmation message appears  
-5. Owner clicks "Yes" to confirm or clicks "No" to disagree  
-  
+3. Owner clicks on one DVD  
+4. System returns the options  
+5. Owner clicks on the "REMOVE THIS DVD"  
+6. System removes the DVD  
 **Exception**:  
-3 There is no DVD in the inventory  
-3.1 system displays in screen--"Oops, no DVDs in your inventory".  
-3 Owner taps on the screen too quickly  
-3.1 system will count the clicks as single click and bring owner to the details of this DVD.  
+no exception  
 
 ##UC01.06.01  
 **Use case Name**: CategoryDVD  
@@ -136,16 +120,14 @@
 **Precondition**: There is at least one DVD  
 **Postcondition**: Save the category in the details  
 **Basic Flow**:    
-1. Owner clicks on "Inventory" from the main manu  
+1. Owner clicks on "Inventory" from the main menu  
 2. System returns the interface of the inventory  
-3. Owner clicks on one DVD and goes into details  
-4. System returns the details interface  
-5. Owner clicks on the top right corner and choose "Edit"  
-6. System returns the edit interface  
-7. Owner chooses the category the DVD belongs to  
-  
+3. Owner clicks on one DVD  
+4. System returns the options  
+5. Owner clicks on the "EDIT THIS DVD"  
+6. System returns the interface let owner to edit  
+7. Owner chooses the category from the list and clicks on "save"  
+8. System saves the information  
 **Exception**:  
-3 There is no DVD in the inventory  
-3.1 system displays in screen--"Oops, no DVDs in your inventory".  
 7 Owner didn't choose the category  
-7.1 system displays in screen--"Each DVD should belong to one category".  
+7.1 System chooses the default category -- "Games"  

@@ -13,7 +13,9 @@
 1. Owner clicks on "Inventory" from the main manu  
 2. System returns the interface of the inventory  
 3. Owner clicks on the top right corner and choose "Add"  
-4. System return the add interface  
+4. System returns the list view  
+5. Owner clicks on "Add New!"  
+6. System returns the interface of adding DVD  
 5. Owner enters information and click "save"  
 6. System saves information  
 **Exception**:  

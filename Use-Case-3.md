@@ -20,7 +20,7 @@
 9. Owner clicks on "Search"  
 10. System returns the input interface  
 11. Owner inputs the name and clicks "SEARCH!"  
-12. System returns the details of searched DVD
+12. System returns the details of searched DVD  
 **Exception**:	  
 12 There is no matching inventory name  
 12.1 System displays nothing    

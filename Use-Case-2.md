@@ -29,11 +29,17 @@
 **Precondition**: Owner knows this person and has tracked him/her  
 **Postcondition**: Owner added the person as friend  
 **Basic Flow**:	  
-1. Owner wants to add a person as friend  
-2. System add this person to owner's friends list  
+1. Owner clicks on "Friend" from the main menu  
+2. System returns the interface of the friend  
+3. Owner clicks on the top right corner  
+4. System returns a list view  
+5. Owner clicks "Add new friends"  
+6. System returns input interface  
+7. Owner inputs a name and clicks "SEARCH!"  
+8. System adds name into the friend list  
 **Exception**:	  
-1 There is no friend, system displays  
-1.1 "You don't have any friend"  
+7 No matching results  
+7.1 System returns "[name] is not a user"  
 
 ##UC02.03.01
 **Use case name**: RemoveFriend  
@@ -46,15 +52,14 @@
 **Precondition**: None  
 **Postcondition**: Owner removed the friend from friend list  
 **Basic Flow**:	  
-1. Owner wants to remove a friend as friend in friend list  
-2. System presents a confirmation message  
-3. Owner confirm  
-4. System remove friend from friend list   
+1. Owner clicks on "Friend" from the main menu  
+2. System returns the interface of the friend  
+3. Owner clicks the friend wants to remove  
+4. System returns the options  
+5. Owner clicks on "REMOVE THIS"  
+6. System removes the chosen friend  
 **Exception**:	  
-3 If owner did not confirm  
-3.1 system cancels remove action    
-4 There is no friend  
-4.1 system displays--"You don't have any friend"  
+no exception  
 
 ##UC02.04.01
 **Use case name**: CreateProfile  
@@ -64,14 +69,14 @@
 **Participating actor**: User  
 **Goal**: User is able to have a profile  
 **Trigger** : User first time log in   
-**Precondition**: User has no profie yet  
+**Precondition**: User has no profile yet  
 **Postcondition**: User had a profile  
 **Basic Flow**:	  
-1. System asks for name, contact infrmation and city of user  
+1. System asks for name, contact information and city of user  
 2. User enter information  
 3. System creates profile for user recording information  
 **Exception**:	 
-2 If user's name already exsits in system  
+2 If user's name already exited in system  
 2.1 System displays an error--"You have already have this username"  
 
 
@@ -86,8 +91,11 @@
 **Precondition**: User knows the name of target user or target user is in user's friend list  
 **Postcondition**: The target profile is present  
 **Basic Flow**:	  
-1. User track the person, and want to see profile  
-2. System presents the profile of the person  
+1. Owner clicks on "Friend" from the main menu  
+2. System returns the interface of the friend  
+3. Owner clicks the friend wants to view  
+4. System returns the options  
+5. Owner clicks on "CHECK PROFILE"  
+6. System returns the profile  
 **Exception**:  
-2 This friend does not have a profile  
-2.1 system displays his username only    
+no exception      

@@ -26,8 +26,12 @@
 **Precondition**: User has authority  
 **Postcondition**: Profile changed  
 **Basic Flow**:  
-1. User changes the profile  
-2. System stores the changes  
+1. Owner clicks on "CONFIG" from the main menu  
+2. System returns the interface of the config  
+3. Owner clicks "MY PROFILE"  
+4. System returns the interface of my profile  
+5. Owner inputs "Contact" and "City" and clicks "SAVE"  
+6. System saves the information  
 **Exception**:  
-2 No changes made  
-2.1 system returns nothing  
+5 No changes made  
+5.1 system returns nothing  

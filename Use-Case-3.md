@@ -9,15 +9,21 @@
 **Precondition**: At least one friend in friend list  
 **Postcondition**: View friend's DVD  
 **Basic Flow**:	  
-1. Borrower enters the inventory name  
-2. System return the results  
-3. Borrower clicks into one friend's inventory  
-4. System returns the interface of friend's DVD list  
+1. Owner clicks on "Friend" from the main menu
+2. System returns the interface of the friend  
+3. Owner Click on one DVD  
+4. System returns the options  
+5. Owner clicks "CHECK INVENTORY"  
+6. System returns the list of friend's inventories  
+7. Owner clicks on the top right corner  
+8. System returns list options  
+9. Owner clicks on "Search"  
+10. System returns the input interface  
+11. Owner inputs the name and clicks "SEARCH!"  
+12. System returns the details of searched DVD
 **Exception**:	  
-1 There is no matching inventory name  
-1.1 System displays nothing  
-1 Empty string  
-1.2 System displays an error -- "You entered nothing"  
+12 There is no matching inventory name  
+12.1 System displays nothing    
 
 ##UC03.01.02
 **Use case name**: SearchByCategory  
@@ -30,10 +36,18 @@
 **Precondition**: Has at least one friend  
 **Postcondition**: View friend's DVD  
 **Basic Flow**:	  
-1. Borrower enters the friend's category  
-2. System return the results  
-3. Borrower clicks into one firend's inventory  
-4. System returns the interface of friend's DVD list  
+1. Owner clicks on "Friend" from the main menu
+2. System returns the interface of the friend  
+3. Owner Click on one DVD  
+4. System returns the options  
+5. Owner clicks "CHECK INVENTORY"  
+6. System returns the list of friend's inventories  
+7. Owner clicks on the top right corner  
+8. System returns list options  
+9. Owner clicks on "Browse"  
+10. System returns all categories  
+11. Owner clicks one category  
+12. System returns the details of DVD belongs to clicked category  
 **Exception**:	  
 1 Empty String  
 1.1 System displays an error -- "You entered nothing"  

@@ -10,7 +10,7 @@
 **Precondition**: Owner needs to know the name of the DVD  
 **Postcondition**: DVD added to the DVD list  
 **Basic Flow**:  
-1. Owner clicks on "Inventory" from the main manu  
+1. Owner clicks on "Inventory" from the main menu  
 2. System returns the interface of the inventory  
 3. Owner clicks on the top right corner and choose "Add"  
 4. System returns the list view  
@@ -35,7 +35,7 @@
 **Precondition**: There is at least one DVD  
 **Postcondition**: Owner can see all details of one DVD which clicked  
 **Basic Flow**:    
-1. Owner clicks on "Inventory" from the main manu  
+1. Owner clicks on "Inventory" from the main menu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD name  
 4. System returns the options  
@@ -56,7 +56,7 @@
 **Precondition**: There is at least one DVD and have authority to change  
 **Postcondition**: Changes to the item to be private or public  
 **Basic Flow**:  
-1. Owner clicks on "Inventory" from the main manu  
+1. Owner clicks on "Inventory" from the main menu  
 2. System returns the interface of the inventory  
 3. Owner clicks on one DVD  
 4. System returns the options  

@@ -4,3 +4,6 @@
 3. Add more user-centered elements  
 4. Refactor our user interface.  
 5. Remove some useless use cases if they don't fit our project.  
+
+###Updated:
+Modify our project so that it could act as a widget in live chat apps.  

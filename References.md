@@ -7,3 +7,6 @@ https://github.com/CMPUT301W15T06
 https://github.com/CMPUT301W15T09  
   
 ##2. Open-source coursewares from eclass and labs  
+Joshua's Lonely twitter  
+Joshua's Movie Catelog  
+Apache HttpClient  http://hc.apache.org/httpclient-3.x/  

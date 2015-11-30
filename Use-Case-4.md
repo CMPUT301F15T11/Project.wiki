@@ -179,54 +179,36 @@
 **Use Case Name**: SetTradeToComplete  
 **Use Case Label**: UC04.10.01  
 **Use Story**: US04.10.01  
-**Participating actor**: Owner  
+**Participating actor**: Owner    
 **Goal**:Owner can set a trade to complete when the borrower returns the DVD and the DVD is then available to trade again.  
-**Trigger**: better to track status of DVDs.  
-**Precondition**: Borrower returns DVD  
+**Trigger**: Borrower has returned the dvd to owner   
+**Precondition**: Borrower has returned the DVD  
 **Postcondition**:DVD is available again to trade  
 **Basic Flow**:  
 1.System records the trade  
-2.Owner clicks any "Trade logs"  
-3.Owner clicks any "Current incoming" trade  
-4.Owner clicks "Set to complete" button  
-5.Trade is set to complete status  
+2.Owner clicks into the page which shows the details of a in-progress trade  
+3.System displays the details of the trade  
+4.Owner clicks "set to complete" in the menu  
+5.Trade is set to complete  
 **Exception**:  
-2 No records record before  
-2.1 System returns an empty record list  
-3 No records record before  
-3.1 System returns an empty record list  
-  
-##UC04.11.01
-**Use Case Name**: ChangeTradeStatus  
-**Use Case Label**: UC04.11.01  
-**Use Story**: US04.11.01  
-**Participating actor**: Owner or borrower  
-**Goal**: Trade of owners or borrowers is assigned to be either in-progress or complete  
-**Trigger**: Easy to organize trade records  
-**Precondition**: Owner accept trade request  
-**Postcondition**:Set trade to in-progress or current status  
-**Basic Flow**:  
-1.Owner accept the trade request  
-2.System assign trade to in-progress  
-2.Owner or borrower click "set to complete"  
-3.System assign trade to complete  
-**Exception**:  
-2 No records record before  
-2.1 system returns an empty record list  
+2 No trade records before  
+2.1 System returns an empty list  
+4. User is not the owner of this trade  
+4.1 System toast a message indicating that  
   
 ##UC04.12.01  
-**Use Case Name**: BrowseInprogress/CompleteTrade  
+**Use Case Name**: BrowseTradeStatus
 **Use Case Label**: UC04.12.01  
 **Use Story**: US04.12.01  
 **Participating actor**: Owner or borrower  
-**Goal**: Owner or borrower can browse all in progess and complete trades as either borrower or owner  
-**Trigger**: Easy to organize trade records  
+**Goal**: Owner or borrower can browse all in progress and complete trades as either borrower or owner  
+**Trigger**: Owner or borrower needs to check the trades related to him    
 **Precondition**: There is at least one record in in-progress or complete status  
 **Postcondition**:All trade records are displayed  
 **Basic Flow**:  
-1.Owner or borrower clicks "In progress"  
+1.Owner or borrower clicks "In progress" category  
 2.System returns all current incoming trade and current outgoing trade  
-3.Owner or borrower clicks "Complete"  
+3.Owner or borrower clicks "Complete" category  
 4.System returns all completed trade  
 **Exception**:  
 2 No records record before  

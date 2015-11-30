@@ -9,3 +9,6 @@ We choose to implement Option2.
 6. For UML and OO Design, please check
 7. For Reuse statement, please check  
 8. For our future release plan, please check
+9. For newly added use cases, please check our wiki page.  
+
+Thank you for viewing this, and have a good day. :)  

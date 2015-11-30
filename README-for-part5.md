@@ -5,10 +5,10 @@ We choose to implement Option2.
 2. Our application requires your emulator to have a emulated camera and a logged-in email accout.
 3. This version of app doesn't support log-in, which means that once you have cleared the data from your phone, you can never retrieve your file. You have to start a new account when starting the app again.
 4. API 21 will give you a better performance of the application.  
-5. For JavaDoc, please check  
-6. For UML and OO Design, please check
-7. For Reuse statement, please check  
-8. For our future release plan, please check
+5. For JavaDoc, please check  JavaDoc wiki page.  
+6. For UML and OO Design, please check UML wiki page.  
+7. For Reuse statement, please check  Reference wiki page  
+8. For our future release plan, please check Release plan for future updates wiki page.  
 9. For newly added use cases, please check our wiki page.  
 
 Thank you for viewing this, and have a good day. :)  

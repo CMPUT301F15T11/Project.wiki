@@ -4,7 +4,7 @@
 **Use Story**: US13.01.01  
 **Participating actor**: Owner  
 **Goal**: Owners can clone other user's item if they own it or a copy  
-**Trigger**: Save effort to build inventory by themselves  
+**Trigger**: owner wants to show the same dvd in his inventory  
 **Precondition**: Owner owns same DVD(s) or a copy with other user  
 **Postcondition**: DVD information clone from other user's inventory to users  
 **Basic Flow**:  

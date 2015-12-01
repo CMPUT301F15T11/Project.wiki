@@ -2,9 +2,13 @@ For part5, we have finished all use cases.
 We choose to implement Option2.  
 
 1. To see how our app is working, you may start with our video demo.  
+  
 2. Our application requires your emulator to have a emulated camera and a logged-in email accout.
+  
 3. This version of app doesn't support log-in, which means that once you have cleared the data from your phone, you can never retrieve your file. You have to start a new account when starting the app again.
+  
 4. API 21 will give you a better performance of the application.  
+  
 5. For JavaDoc, please check  JavaDoc wiki page.  
 https://github.com/CMPUT301F15T11/Project/wiki/JavaDoc  
   

@@ -7,7 +7,7 @@ We choose to implement Option2.
 4. API 21 will give you a better performance of the application.  
 5. For JavaDoc, please check  JavaDoc wiki page.  
 6. For UML and OO Design, please check UML wiki page.  
-7. For Reuse statement, please check  Reference wiki page  
+7. For Reuse statement, please check  Reference wiki page and Reuse wiki page  
 8. For our future release plan, please check Release plan for future updates wiki page.  
 9. For newly added use cases, please check our wiki page.  
 
